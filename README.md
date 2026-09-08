@@ -55,7 +55,7 @@ Love solving problems, learning languages and reading tech books and newspaper
 
 <div align="center">
 
-⚡ Love the hard things
+⚡ Hello World
 
 </div>
 
